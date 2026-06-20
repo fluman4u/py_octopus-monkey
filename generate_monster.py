@@ -61,7 +61,7 @@ segments = [
     {
         'name': 'Segment 1: Awakening (恐怖起身)',
         'filename': 'monster_awakening.mp4',
-        'prompt': '''photorealistic 3D render of same octopus-monkey creature from reference image, centered composition, creature always visible in frame, lying on dark mossy forest floor scattered with wet fallen leaves,
+        'prompt': '''The protagonist of the video is an octopus monkey creature, rendered in vivid 3D based on the reference images. At the beginning of the video, the frame freezes as the octopus monkey lies on the ground, fast asleep, with the composition centered. The creature remains visible throughout the frame, lying on the dark forest floor covered in moss, with wet fallen leaves scattered around,
 creature's distinctive head with large expressive eyes featuring detailed irises and pupils, textured wrinkled skin with visible pores and veins,
 thick muscular tentacles with intricate suction cup patterns and realistic skin folds hanging lifeless,
 tentacles spread out and completely still on damp earthy ground with visible water puddles and moisture,
@@ -78,7 +78,7 @@ visible wet footprints and tentacle drag marks forming on the ground'''
     {
         'name': 'Segment 2: Crawling (非对称行走)',
         'filename': 'monster_crawling.mp4',
-        'prompt': '''photorealistic 3D render of same octopus-monkey creature from reference image now fully upright and standing, continuing from previous scene where creature just awakened, creature always centered and visible in frame, continuous presence, crawling forward on same mossy forest ground,
+        'prompt': '''the same octopus-monkey creature now fully upright and standing, continuing from previous scene where creature just awakened, creature always centered and visible in frame, continuous presence, crawling forward on same mossy forest ground,
 creature's distinctive tentacles and body structure identical to reference image with realistic textures and detailed skin patterns,
 thick muscular tentacles with visible vein structures and intricate suction cup arrangements,
 tentacles moving in asymmetric rhythm, left and right sides moving differently with organic fluidity,
@@ -96,7 +96,7 @@ persistent glistening moisture on creature body reflecting sunlight'''
     {
         'name': 'Segment 3: Approach (压迫逼近)',
         'filename': 'monster_approach.mp4',
-        'prompt': '''photorealistic 3D render of same terrifying octopus-monkey creature from reference image continuing forward approach from previous crawling scene, creature always facing camera, centered in frame, never leaves view, approaching the camera directly,
+        'prompt': '''the same terrifying octopus-monkey creature continuing forward approach from previous crawling scene, creature always facing camera, centered in frame, never leaves view, approaching the camera directly,
 creature's face and tentacles identical to reference image with exact same colors, textures and intricate details,
 expressive detailed eyes with realistic reflections and pupil dilation, wrinkled textured skin with visible pores,
 thick muscular tentacles with complex suction cup patterns and natural skin folds,
@@ -298,7 +298,7 @@ def generate_segment(seg, reference_image_url, api_key, client):
         print('  This may take 2-10 minutes. Please wait...')
         
         try:
-            max_attempts = 60
+            max_attempts = 600 # Poll every 15 seconds for up to 2.5 hours
             for i in range(max_attempts):
                 time.sleep(15)
                 
