@@ -135,7 +135,7 @@ def download_video(video_url, output_path, api_key):
         headers['Authorization'] = f'Bearer {api_key}'
     
     try:
-        response = requests.get(video_url, headers=headers, timeout=300, stream=True)
+        response = requests.get(video_url, headers=headers, timeout=3000, stream=True)
         response.raise_for_status()
         
         total_size = int(response.headers.get('content-length', 0))
